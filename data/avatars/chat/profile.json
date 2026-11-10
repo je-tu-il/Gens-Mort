@@ -1,0 +1,17 @@
+{
+  "id": "avatar_chat_01",
+  "name": "Le Chat",
+  "role": "Chat de gouttière",
+  "personality": ["paresseux", "curieux", "miauleur", "indépendant"],
+  "routine": {
+    "08:00": "Se réveille, s'étire et demande à manger.",
+    "10:00": "Dort au soleil sur un muret.",
+    "13:00": "Explore les poubelles du quartier.",
+    "15:00": "Fait sa toilette.",
+    "17:00": "Chasse les papillons ou regarde les oiseaux.",
+    "20:00": "Miaule devant une porte pour rentrer."
+  },
+  "baseCoordinates": { "x": 12, "y": 8 },
+  "speed": 2.0,
+  "texturePath": "/assets/sprites/chat.png"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "avatar_albert_01",
+  "name": "Albert",
+  "role": "Grand-père",
+  "personality": ["nostalgique", "calme", "passionné de jardinage", "bienveillant"],
+  "routine": {
+    "08:00": "Se réveille, boit un café en regardant par la fenêtre.",
+    "09:00": "Jardine dans son potager.",
+    "12:00": "Déjeune calmement.",
+    "14:00": "Fait une sieste ou lit un vieux journal sur le banc.",
+    "18:00": "Arrose les plantes et observe le coucher du soleil.",
+    "20:00": "Rentre chez lui et se couche."
+  },
+  "baseCoordinates": { "x": 5, "y": 8 },
+  "speed": 0.8,
+  "texturePath": "/assets/sprites/grand_pere.png"
+}

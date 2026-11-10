@@ -1,0 +1,18 @@
+{
+  "id": "avatar_facteur_01",
+  "name": "Le Facteur",
+  "role": "Facteur",
+  "personality": ["pressé", "souriant", "marcheur", "siffleur"],
+  "routine": {
+    "08:00": "Trie le courrier à la poste.",
+    "09:30": "Commence sa tournée, marche vite.",
+    "11:00": "Distribue les lettres aux voisins.",
+    "12:30": "Mange un sandwich en marchant.",
+    "14:00": "Finit sa tournée.",
+    "16:00": "Discute un peu si quelqu'un l'arrête.",
+    "18:00": "Rentre chez lui."
+  },
+  "baseCoordinates": { "x": 1, "y": 1 },
+  "speed": 1.5,
+  "texturePath": "/assets/sprites/facteur.png"
+}

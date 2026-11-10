@@ -1,0 +1,17 @@
+{
+  "id": "avatar_dupont_01",
+  "name": "Mme. Dupont",
+  "role": "Voisine",
+  "personality": ["bavarde", "observatrice", "curieuse", "énergique"],
+  "routine": {
+    "07:30": "Balaye devant sa porte pour observer la rue.",
+    "10:00": "Fait le tour du quartier.",
+    "12:30": "Déjeune et écoute la radio.",
+    "15:00": "Prend le thé sur son balcon.",
+    "18:00": "Discute avec les passants.",
+    "21:00": "Rentre et ferme les volets."
+  },
+  "baseCoordinates": { "x": 10, "y": 5 },
+  "speed": 1.2,
+  "texturePath": "/assets/sprites/voisine.png"
+}

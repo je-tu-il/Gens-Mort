@@ -1,0 +1,39 @@
+# FUTURES MISES À JOUR — Le Metaverse des Souvenirs
+# ================================================
+
+## Extension Chrome — Export de conversations
+---
+Idée : Créer une extension Chrome qui permet d'exporter facilement des conversations
+depuis différentes plateformes vers un fichier .txt formaté compatible avec l'import
+de personnage.
+
+Plateformes ciblées :
+- Discord (messages DM et serveurs)
+- Instagram (DMs)
+- WhatsApp Web
+- Messenger (Facebook)
+- Telegram Web
+- Twitter/X (DMs)
+- iMessage (si interface web disponible)
+
+Format d'export .txt proposé :
+---
+[NOM_PERSONNE] 14:32 : Salut, comment ça va ?
+[MOI] 14:33 : Ça va et toi ?
+[NOM_PERSONNE] 14:35 : Bah écoute tranquille, je suis au jardin là
+---
+
+Fonctionnalités de l'extension :
+- Bouton "Exporter pour Metaverse" dans l'interface de chaque plateforme
+- Sélection de la plage de dates à exporter
+- Anonymisation optionnelle des autres participants
+- Export en .txt avec le format standard ci-dessus
+- Détection automatique du nom de l'interlocuteur
+
+Stack technique envisagée :
+- Chrome Extension Manifest V3
+- Content scripts pour chaque plateforme
+- Popup UI pour la configuration d'export
+- Aucun serveur requis, tout en local
+
+Priorité : Moyenne (après la v1 stable)
