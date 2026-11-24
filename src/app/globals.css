@@ -48,3 +48,19 @@ body {
 ::-webkit-scrollbar-thumb:hover {
   background: rgba(255, 255, 255, 0.25);
 }
+
+.memories-content { min-width: 0; min-height: 0; }
+.memories-shell :where(a, button, input, select, textarea):focus-visible { outline: 2px solid #e8c881; outline-offset: 3px; }
+.memories-skip { position: fixed; z-index: 100; top: .75rem; left: .75rem; padding: .75rem 1rem; border-radius: .5rem; background: #f4d697; color: #271f29; transform: translateY(-200%); }
+.memories-skip:focus { transform: translateY(0); }
+
+.memories-sidebar { flex: 0 0 auto; }
+@media (max-width: 700px) {
+  .memories-shell { flex-direction: column; }
+  .memories-sidebar { width: 100%; height: auto; padding: .75rem 0 .25rem; border-right: 0; border-bottom: 1px solid rgb(255 255 255 / 10%); }
+  .memories-brand { margin-bottom: .375rem; padding-inline: .75rem; }
+  .memories-brand h1 { font-size: 1.125rem; }
+  .memories-brand br { display: none; }
+  .memories-nav { flex-direction: row; gap: .25rem; padding: .375rem .75rem; overflow-x: auto; }
+  .memories-nav a { flex: 0 0 auto; min-height: 44px; padding: .5rem .625rem; }
+}

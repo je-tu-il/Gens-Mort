@@ -14,9 +14,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="fr" suppressHydrationWarning>
-      <body className="antialiased flex h-screen overflow-hidden bg-[#14111d] text-white/90" suppressHydrationWarning>
+      <body className="memories-shell antialiased flex h-dvh overflow-hidden bg-[#14111d] text-white/90" suppressHydrationWarning>
+        <a className="memories-skip" href="#contenu">Aller au contenu</a>
         <Sidebar />
-        <main className="flex-1 overflow-auto">
+        <main id="contenu" className="memories-content flex-1 overflow-auto">
           {children}
         </main>
       </body>
