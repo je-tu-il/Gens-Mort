@@ -64,3 +64,19 @@ body {
   .memories-nav { flex-direction: row; gap: .25rem; padding: .375rem .75rem; overflow-x: auto; }
   .memories-nav a { flex: 0 0 auto; min-height: 44px; padding: .5rem .625rem; }
 }
+
+@media screen {
+  :root { --interface-accent: #875194; --interface-edge: color-mix(in srgb, var(--interface-accent) 58%, currentColor 42%); }
+  :where(h1, h2, h3) { text-wrap: balance; }
+  :where(button, input, select, textarea, a):focus-visible { outline: 2px solid var(--interface-edge); outline-offset: 3px; }
+  :where(.memories-content) { box-shadow: inset 0 2px 0 var(--interface-edge); }
+  :where(.memories-content) :where(h1), h1:where(.memories-content) { letter-spacing: -.035em; line-height: 1.12; }
+  :where(.memories-content) { border-color: color-mix(in srgb, var(--interface-accent) 45%, transparent); }
+  :where(input[type="checkbox"], input[type="radio"], input[type="range"]) { accent-color: var(--interface-accent); }
+  ::selection { background: var(--interface-accent); color: white; }
+}
+
+@media screen {
+  .memories-content h1 { letter-spacing: -.044em; }
+  .memories-content header:focus-within { border-color: #bb8fbb85; }
+}
